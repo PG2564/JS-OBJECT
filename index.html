@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Objects in JS</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+    <script>
+var student ={
+    name: "lundivig van beethovan",
+    age:55,
+    nationality:"france",
+    clubs:["music","chess","opera"]
+}
+document.getElementById("result").innerHTML = student.clubs[2]
+
+student.nationality="italy"
+console.log(student)
+
+var alikeys=Object.keys(student)
+console.log(alikeys)
+
+var alivalues=Object.values(student)
+console.log(alivalues)
+
+var alinetries=Object.entries(student)
+console.log(alinetries)
+    </script>
+</body>
+</html>
